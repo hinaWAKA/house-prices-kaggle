@@ -1,0 +1,17 @@
+# data (Kaggle data files)
+data/
+
+# outputs (submission, logs, etc.)
+outputs/
+
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+
+# OS
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
